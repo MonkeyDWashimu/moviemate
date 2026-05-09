@@ -1,0 +1,84 @@
+.movie_details_page {
+  background-color: #000;
+  min-height: 100vh;
+  color: white;
+}
+
+.movie_backdrop {
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.movie_backdrop_overlay {
+  background: rgba(0, 0, 0, 0.65);
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.movie_details_content {
+  display: flex;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+  padding-top: 100px;
+}
+
+.movie_details_poster {
+  width: 350px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.movie_details_title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.movie_year {
+  font-weight: 300;
+  color: #ccc;
+}
+
+.movie_details_meta {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.movie_details_score {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.score_circle {
+  background: #1a1a2e;
+  border: 3px solid #21d07a;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.movie_details_tagline {
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+.movie_details_overview {
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+.back_button {
+  display: inline-block;
+  margin: 20px 40px;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
